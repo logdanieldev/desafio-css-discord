@@ -1,0 +1,244 @@
+:root {
+  --brand-color: #5865f2;
+  --dark-bg: #23272a;
+  --dark-gray-bg: #f6f6f6;
+  --white: #ffffff;
+  --black: #000000;
+  --text-color: #23272a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "gg sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 16px 32px;
+  border-radius: 28px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.btn-light {
+  background-color: var(--white);
+  color: var(--black);
+}
+.btn-light:hover {
+  color: var(--brand-color);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+.btn-dark {
+  background-color: var(--dark-bg);
+  color: var(--white);
+}
+.btn-dark:hover {
+  background-color: #36393f;
+}
+.btn-brand {
+  background-color: var(--brand-color);
+  color: var(--white);
+}
+.btn-brand:hover {
+  background-color: #7983f5;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+.btn-large {
+  font-size: 20px;
+}
+
+.hero-section {
+  background: url("img-header.png") center/cover no-repeat;
+  color: var(--white);
+  padding: 20px 40px;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 80px;
+}
+
+.main-nav .logo {
+  font-size: 16px;
+  font-weight: bold;
+  color: var(--white);
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+}
+
+.nav-links a {
+  color: var(--white);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+.hamburger-menu {
+  display: none;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  padding-bottom: 120px;
+}
+
+.hero-content h1 {
+  font-size: 56px;
+  font-family: "Ginto Nord", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-weight: 800;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+}
+
+.hero-content p {
+  font-size: 20px;
+  max-width: 700px;
+  margin: 0 auto 32px auto;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.feature-section {
+  padding: 120px 40px;
+}
+
+.bg-gray {
+  background-color: var(--dark-gray-bg);
+}
+
+.feature-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 100px;
+}
+
+.feature-content.reverse {
+  flex-direction: row-reverse;
+}
+
+.feature-content img {
+  max-width: 60%;
+}
+
+.feature-content .text-content {
+  max-width: 40%;
+}
+
+.text-content h2 {
+  font-size: 48px;
+  font-weight: 800;
+  margin-bottom: 24px;
+}
+
+.final-cta-section {
+  padding: 120px 40px;
+  text-align: center;
+}
+
+.final-cta-content {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.final-cta-content h2 {
+  font-family: "Ginto Nord", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 40px;
+  font-weight: 800;
+}
+
+.final-cta-content p {
+  max-width: 800px;
+  margin: 24px auto 0 auto;
+}
+
+.final-cta-content img {
+  width: 100%;
+  margin-top: 16px;
+}
+
+.page-footer {
+  background-color: #23272a;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.page-footer img {
+  max-width: 150px;
+  height: auto;
+}
+
+@media (max-width: 1024px) {
+  .nav-links {
+    display: none;
+  }
+  .hamburger-menu {
+    display: block;
+  }
+
+  .feature-content,
+  .feature-content.reverse {
+    flex-direction: column;
+    text-align: center;
+  }
+  .feature-content img,
+  .feature-content .text-content {
+    max-width: 90%;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 32px;
+  }
+  .hero-content p {
+    font-size: 16px;
+  }
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  .btn-large {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .text-content h2 {
+    font-size: 28px;
+  }
+}
